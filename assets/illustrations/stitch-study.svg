@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1200" fill="none">
+  <defs>
+    <linearGradient id="ground" x1="73" y1="108" x2="920" y2="1129" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#35312B"/>
+      <stop offset="1" stop-color="#171714"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="219" y1="71" x2="778" y2="1124" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9DFD1"/>
+      <stop offset="1" stop-color="#C8B99F"/>
+    </linearGradient>
+    <pattern id="threads" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path d="M0 0v16" stroke="#786C5A" stroke-opacity=".15"/>
+    </pattern>
+  </defs>
+  <path fill="url(#ground)" d="M0 0h1000v1200H0z"/>
+  <path fill="#B8935E" fill-opacity=".36" d="M92 0h816v1200H92z"/>
+  <path fill="url(#panel)" d="M143 0h714v1200H143z"/>
+  <path fill="url(#threads)" d="M143 0h714v1200H143z"/>
+  <path stroke="#F8F3EB" stroke-opacity=".65" stroke-width="2" d="M184 0v1200m632-1200v1200"/>
+  <path stroke="#725D3E" stroke-width="4" stroke-dasharray="2 19" d="M500 55v1090"/>
+  <path stroke="#B8935E" stroke-width="2" d="M464 55h72m-72 1090h72"/>
+  <path stroke="#897B67" stroke-opacity=".45" stroke-width="2" d="M230 186c113 39 227 49 341 30 88-14 176-44 267-88M230 1018c111-48 218-63 323-48 99 14 194 51 285 110"/>
+  <path fill="#171714" fill-opacity=".68" d="M142 1091h716v109H142z"/>
+  <text x="190" y="1155" fill="#F4EEE5" font-family="Georgia,serif" font-size="15" letter-spacing="4">A STUDY IN FINISH</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1400" fill="none">
+  <defs>
+    <linearGradient id="ground" x1="120" y1="100" x2="1090" y2="1370" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9CBB8"/>
+      <stop offset="1" stop-color="#A99A86"/>
+    </linearGradient>
+    <linearGradient id="cloth" x1="384" y1="267" x2="858" y2="1097" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6F0E7"/>
+      <stop offset=".54" stop-color="#E9E0D3"/>
+      <stop offset="1" stop-color="#CEC0AE"/>
+    </linearGradient>
+    <pattern id="grain" width="14" height="14" patternUnits="userSpaceOnUse">
+      <path d="M0 13.5h14" stroke="#fff" stroke-opacity=".14"/>
+    </pattern>
+  </defs>
+  <path fill="url(#ground)" d="M0 0h1200v1400H0z"/>
+  <path fill="url(#grain)" d="M0 0h1200v1400H0z"/>
+  <path stroke="#6E6254" stroke-opacity=".36" d="M76 84h1048v1232H76z"/>
+  <path stroke="#F7F1E8" stroke-opacity=".6" stroke-width="2" d="M101 110h998v1180H101z"/>
+  <path fill="#352F28" fill-opacity=".09" d="M667 212c115 56 216 160 252 300 44 168 17 422-35 638-21 86-73 149-144 149-86 0-127-79-161-197-35-120-61-272-53-430 8-160 45-320 141-460Z"/>
+  <path fill="url(#cloth)" d="M586 196c-94 15-149 93-173 196l-88 84 92 139-66 486c74 81 210 128 350 125 141-4 264-48 322-120l-75-486 91-144-95-84c-28-102-88-177-181-195l-89 72-88-73Z"/>
+  <path stroke="#B8935E" stroke-width="3" stroke-dasharray="3 13" d="m502 366-73 237 45 423M700 270l-2 840m194-744 65 238-41 424"/>
+  <path stroke="#847665" stroke-opacity=".48" stroke-width="2" d="M508 369c-33 113-44 222-31 327 12 96 40 210 50 326m174-752c-36 107-50 214-43 321 7 110 33 230 37 352m181-550c29 106 40 211 29 318-11 110-33 227-43 346"/>
+  <path stroke="#F8F3EB" stroke-opacity=".78" stroke-width="2" d="M542 354c-19 88-26 174-21 262m306-253c20 81 26 169 19 264m-204 496c32 17 74 28 121 32"/>
+  <circle cx="1000" cy="214" r="48" stroke="#F6F0E7" stroke-opacity=".72"/>
+  <path stroke="#F6F0E7" stroke-opacity=".72" d="M1000 178v72m-36-36h72"/>
+  <text x="129" y="1194" fill="#F8F3EB" font-family="Georgia,serif" font-size="17" letter-spacing="5">FORM · FABRIC · FINISH</text>
+  <path stroke="#D7BD91" stroke-width="2" d="M129 1220h292"/>
+</svg>

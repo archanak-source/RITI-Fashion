@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1200" fill="none">
+  <defs>
+    <linearGradient id="ground" x1="65" y1="34" x2="923" y2="1151" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9CCBA"/>
+      <stop offset="1" stop-color="#8E806B"/>
+    </linearGradient>
+    <linearGradient id="cloth" x1="183" y1="72" x2="822" y2="1144" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4EEE4"/>
+      <stop offset=".55" stop-color="#DFD4C4"/>
+      <stop offset="1" stop-color="#C2B29B"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#ground)" d="M0 0h1000v1200H0z"/>
+  <path fill="url(#cloth)" d="M0 0h627l373 335v865H0V0Z"/>
+  <path fill="#B9A990" fill-opacity=".58" d="M626 0v1200h-98V0h98Z"/>
+  <path stroke="#F8F3EB" stroke-opacity=".8" stroke-width="3" d="M180 0v1200m447-1200v1200"/>
+  <path stroke="#776957" stroke-opacity=".48" stroke-width="2" d="M93 134c130 59 258 72 386 41m-385 891c120-66 250-92 386-74m266-744c77 38 146 86 208 145"/>
+  <circle cx="396" cy="340" r="24" fill="#B8935E"/>
+  <circle cx="396" cy="340" r="12" stroke="#F7F1E8" stroke-opacity=".86" stroke-width="2"/>
+  <circle cx="396" cy="492" r="24" fill="#B8935E"/>
+  <circle cx="396" cy="492" r="12" stroke="#F7F1E8" stroke-opacity=".86" stroke-width="2"/>
+  <circle cx="396" cy="644" r="24" fill="#B8935E"/>
+  <circle cx="396" cy="644" r="12" stroke="#F7F1E8" stroke-opacity=".86" stroke-width="2"/>
+  <path stroke="#B8935E" stroke-width="3" stroke-dasharray="3 13" d="M472 120v960"/>
+  <text x="121" y="1087" fill="#51483D" font-family="Georgia,serif" font-size="16" letter-spacing="4">DETAIL · WITH INTENTION</text>
+</svg>

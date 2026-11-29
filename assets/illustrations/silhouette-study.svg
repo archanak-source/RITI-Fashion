@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1200" fill="none">
+  <defs>
+    <linearGradient id="paper" x1="100" y1="70" x2="900" y2="1140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2ECE2"/>
+      <stop offset="1" stop-color="#D7C8B4"/>
+    </linearGradient>
+    <linearGradient id="shape" x1="362" y1="205" x2="710" y2="1035" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BDAE99"/>
+      <stop offset=".5" stop-color="#E9E0D4"/>
+      <stop offset="1" stop-color="#B9A990"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h1000v1200H0z"/>
+  <path stroke="#8D7C64" stroke-opacity=".32" d="M82 75h836v1050H82z"/>
+  <path stroke="#B8935E" stroke-width="2" d="M128 130v-34h34m678 0h34v34M128 1070v34h34m678 0h34v-34"/>
+  <path fill="url(#shape)" d="m384 193-147 111-84 223 97 70-18 390c72 69 172 110 276 110 106 0 208-40 279-107l-24-393 103-71-88-224-157-108-108 92-129-93Z"/>
+  <path stroke="#6F6353" stroke-opacity=".64" stroke-width="2" d="m384 193-46 171 170 117 168-119-54-169M508 481l-1 509m-190-492 37 427m344-429-40 424"/>
+  <path stroke="#B8935E" stroke-width="3" stroke-dasharray="3 13" d="m339 364-55 235m389-232 58 234M508 481v485"/>
+  <path stroke="#FBF8F2" stroke-opacity=".75" stroke-width="2" d="M433 231c-26 80-31 151-12 215m165-211c25 77 30 150 10 216m-200 376c72 34 151 52 214 48"/>
+  <text x="137" y="1073" fill="#554C40" font-family="Georgia,serif" font-size="16" letter-spacing="4">FORM · IN STUDY</text>
+</svg>
